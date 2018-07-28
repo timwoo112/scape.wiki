@@ -6,4 +6,4 @@ Player must drink and eat to survive in the game. I would like this to be kind o
 Job should occur during the players actual working hours?
 I would almost like to make it so that the player does not get to pick their original job or position. (ie. They start they game by working in an agency, or just as a common person. I like this because it simulates real life where you don't always get to pick your starting point. 
 # Economy
-This is very important. It should be used to gain money. 
+This is very important. A stock market type thing should be available.  
